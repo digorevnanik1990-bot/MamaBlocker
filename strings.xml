@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_desc">Закрывает приложения из списка мамы, пока телефон заблокирован. Содержимое экрана не читается и не передаётся.</string>
+</resources>
